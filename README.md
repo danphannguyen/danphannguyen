@@ -1,9 +1,6 @@
 # Dan Phan Nguyen
 
-**Full-stack developer & designer**
-
-I build interfaces that feel good to use — from the first interaction to the last detail.
-Currently focused on web development and creative tooling.
+**Creative Full-stack developer**
 
 [LinkedIn](https://linkedin.com/in/dan-phan-nguyen-7a55a3251) · [Portfolio](https://danpn.eu_) · [Email](mailto:danphannguyen.contact@gmail.com)
 
